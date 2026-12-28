@@ -27,3 +27,40 @@ The [`AWS-IAM`](./AWS-IAM/README.md) module covers a comprehensive hands-on impl
 - **Evidence-Based Verification**: Includes all 12 console screenshots verifying permission enforcement and error diagnostics.
 
 For the full breakdown and policy documents, explore the [AWS-IAM Module](./AWS-IAM/README.md).
+
+---
+
+## Featured Module: Amazon VPC, VPC Peering & Multi-AZ Mini Project
+
+The [`VPC`](./VPC/README.md) module covers AWS cloud networking from fundamentals to a highly available, production-style deployment:
+
+- **VPC Fundamentals ([`VPC.md`](./VPC/VPC.md))**: Physical-to-VPC evolution, CIDR planning and the 5 AWS-reserved IPs (`10.81.0.0/16` / `/24`), Public vs. Private Subnets, Route Tables, Internet Gateway vs. NAT Gateway, Bastion (jump server) pattern, Security Groups vs. NACLs, and 3-tier architecture.
+- **VPC Peering ([`VPC-Peering.md`](./VPC/VPC-Peering.md))**: Private VPC-to-VPC connectivity over the AWS backbone, non-overlapping CIDR rules, route table and SG/NACL setup, cross-region & cross-account peering, non-transitive routing gotcha, Transit Gateway comparison, AWS CLI commands, Terraform snippet, and troubleshooting with `nc -vz`.
+- **Multi-AZ Mini Project ([`VPC_MiniProject.md`](./VPC/VPC_MiniProject.md))**: Production-style `prod-vpc` (`10.81.0.0/16`) across 2 Availability Zones featuring an Application Load Balancer (`HTTP :80`), Target Group health checks, one NAT Gateway per AZ, private Amazon Linux/Apache (`httpd`) EC2 instances, Auto Scaling Group (`Min: 2 / Desired: 2 / Max: 4`), Launch Template + User Data, self-healing, and Security Group best practices.
+
+![Production-Style AWS VPC Architecture](./VPC/diagrams/aws-vpc-mini-project.jpg)
+
+For all notes, diagrams, CLI/Terraform examples, and troubleshooting runbooks, explore the [VPC Module](./VPC/README.md).
+
+---
+
+## Repository Structure
+
+```text
+AWS_cloud_resources_My-Cloud-Lab/
+├── README.md
+├── AWS-IAM/
+│   ├── README.md
+│   ├── IAM_Lab_Documentation.md
+│   ├── policies/
+│   └── screenshots/
+└── VPC/
+    ├── README.md
+    ├── VPC.md
+    ├── VPC-Peering.md
+    ├── VPC_MiniProject.md
+    └── diagrams/
+        ├── aws-vpc-subnets.jpg
+        ├── aws-vpc-peering.jpg
+        └── aws-vpc-mini-project.jpg
+```
