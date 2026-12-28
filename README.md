@@ -38,8 +38,6 @@ The [`VPC`](./VPC/README.md) module covers AWS cloud networking from fundamental
 - **VPC Peering ([`VPC-Peering.md`](./VPC/VPC-Peering.md))**: Private VPC-to-VPC connectivity over the AWS backbone, non-overlapping CIDR rules, route table and SG/NACL setup, cross-region & cross-account peering, non-transitive routing gotcha, Transit Gateway comparison, AWS CLI commands, Terraform snippet, and troubleshooting with `nc -vz`.
 - **Multi-AZ Mini Project ([`VPC_MiniProject.md`](./VPC/VPC_MiniProject.md))**: Production-style `prod-vpc` (`10.81.0.0/16`) across 2 Availability Zones featuring an Application Load Balancer (`HTTP :80`), Target Group health checks, one NAT Gateway per AZ, private Amazon Linux/Apache (`httpd`) EC2 instances, Auto Scaling Group (`Min: 2 / Desired: 2 / Max: 4`), Launch Template + User Data, self-healing, and Security Group best practices.
 
-![Production-Style AWS VPC Architecture](./VPC/diagrams/aws-vpc-mini-project.jpg)
-
 For all notes, diagrams, CLI/Terraform examples, and troubleshooting runbooks, explore the [VPC Module](./VPC/README.md).
 
 ---
