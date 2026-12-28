@@ -138,10 +138,10 @@ cat > /var/www/html/index.html <<'EOF'
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Mind Circuit Facebook Page</title>
+    <title>VPC Mini Project</title>
 </head>
 <body>
-    <h1>Welcome to Mind Circuit Facebook page</h1>
+    <h1>VPC Mini Project</h1>
 </body>
 </html>
 EOF
