@@ -13,7 +13,7 @@ This repository serves as a centralized portfolio of hands-on cloud engineering 
 | Module / Directory | Topic | Key Concepts & Services | Status |
 | :--- | :--- | :--- | :--- |
 | [**`AWS-IAM/`**](./AWS-IAM/README.md) | **Identity & Access Management (IAM)** | IAM Users, User Groups (RBAC), AWS Managed Policies, Customer Managed Policies, Resource-Level ARNs, Least Privilege, Authorization Troubleshooting | Completed |
-| [**`VPC/`**](./VPC/README.md) | **Virtual Private Cloud (VPC) & VPC Peering** | CIDR & Reserved IPs, Public vs Private Subnets, Route Tables, IGW, NAT Gateway, Bastion Host, SG vs NACL, VPC Peering, CLI & Terraform | Completed |
+| [**`VPC/`**](./VPC/README.md) | **Virtual Private Cloud (VPC) & VPC Peering** | CIDR & Reserved IPs, Public vs Private Subnets, Route Tables, IGW, NAT Gateway, Bastion Host, SG vs NACL, VPC Peering, CLI & Terraform, Multi-AZ VPC Mini Project (ALB + ASG) | Completed |
 
 ---
 

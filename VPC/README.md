@@ -14,6 +14,7 @@ Structured notes, reference architectures, CLI/Terraform examples, and troublesh
 | :--- | :--- |
 | [**`VPC.md`**](./VPC.md) | Virtual Private Cloud fundamentals, CIDR & AWS-reserved IPs, Public vs Private Subnets, Route Tables, Internet Gateway (IGW), NAT Gateway, Bastion / Jump Server pattern, Security Groups vs NACLs, 3-tier architecture, and hands-on lab steps |
 | [**`VPC-Peering.md`**](./VPC-Peering.md) | Private VPC-to-VPC connectivity, non-overlapping CIDR rules, peering setup & route tables, Security Group/NACL checks, cross-region & cross-account peering, non-transitive routing, Transit Gateway comparison, AWS CLI, Terraform, and troubleshooting |
+| [**`17.3September_MiniProject.md`**](./17.3September_MiniProject.md) | Production-style multi-AZ VPC mini project (`prod-vpc`, `10.81.0.0/16`) with ALB, Target Group, NAT Gateway per AZ, Auto Scaling Group (2/2/4), Launch Template, User Data (Apache), Security Group best practices, self-healing, and troubleshooting runbooks |
 
 ---
 
@@ -24,6 +25,9 @@ Structured notes, reference architectures, CLI/Terraform examples, and troublesh
 
 ### 2. AWS VPC Peering & Non-Transitive Routing
 ![AWS VPC Peering Explained](./diagrams/aws-vpc-peering.jpg)
+
+### 3. Production-Style AWS VPC Mini Project
+![Production-Style AWS VPC Architecture](./diagrams/aws-vpc-mini-project.jpg)
 
 ---
 
@@ -48,7 +52,9 @@ VPC/
 ├── README.md
 ├── VPC.md
 ├── VPC-Peering.md
+├── 17.3September_MiniProject.md
 └── diagrams/
     ├── aws-vpc-subnets.jpg
-    └── aws-vpc-peering.jpg
+    ├── aws-vpc-peering.jpg
+    └── aws-vpc-mini-project.jpg
 ```
