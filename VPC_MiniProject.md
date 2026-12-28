@@ -1,6 +1,5 @@
-# Batch 18 — AWS Cloud Mini Project: Production-Style VPC Architecture
+# AWS Cloud Mini Project: Production-Style VPC Architecture
 
-**Date implemented: 17 September 2026**
 **Reference followed:** [AWS VPC example — private subnets with NAT](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-example-private-subnets-nat.html)
 
 Friends, this is the mini project that ties together nearly everything from the last two weeks — VPC, subnets, Internet Gateway, NAT Gateway, ALB, Target Group, Auto Scaling Group, Launch Template, User Data, and Security Groups — into one real, working deployment. Where a concept was already covered in depth in an earlier date file, this doc links back to it instead of re-explaining it, and focuses on how it was actually configured and used **in this project**.
