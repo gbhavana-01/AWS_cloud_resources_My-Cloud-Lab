@@ -26,7 +26,7 @@ Structured notes, reference diagrams, and hands-on steps covering **Cloud Comput
 | **Availability Zone (AZ)** | Physically separate data center inside a region (e.g., `ap-south-1a`, `ap-south-1b`) | Fault tolerance and high availability |
 | **Multi-AZ Architecture** | Redundancy designed across multiple AZs (not automatic by default) | Keeping apps online with EC2 + ALB + Auto Scaling + RDS Multi-AZ |
 | **`ssh -i <key>.pem ec2-user@<dns>`** | Authenticate via key pair and connect to an Amazon Linux EC2 instance | Secure remote administration on a newly provisioned server |
-| **`sudo su -`** | Elevate shell privileges to `root` when administrative access is required | Installing packages and managing system-level configurations |
+| **`sudo su -`** | Elevate shell privileges to `root` when administrative access is required | Installing packages and managing system-level configurations. |
 
 ---
 
