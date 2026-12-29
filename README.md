@@ -13,6 +13,7 @@ This repository serves as a centralized portfolio of hands-on cloud engineering 
 | Module / Directory | Topic | Key Concepts & Services | Status |
 | :--- | :--- | :--- | :--- |
 | [**`AWS-IAM/`**](./AWS-IAM/README.md) | **Identity & Access Management (IAM)** | IAM Users, User Groups (RBAC), AWS Managed Policies, Customer Managed Policies, Resource-Level ARNs, Least Privilege, Authorization Troubleshooting | Completed |
+| [**`EC2/`**](./EC2/README.md) | **Amazon EC2 & Cloud Fundamentals** | On-Premises vs Cloud, AWS Free Tier, Regions vs Availability Zones, Multi-AZ High Availability, Launching EC2, SSH Access, Essential Linux Commands | Completed |
 | [**`VPC/`**](./VPC/README.md) | **Virtual Private Cloud (VPC) & VPC Peering** | CIDR & Reserved IPs, Public vs Private Subnets, Route Tables, IGW, NAT Gateway, Bastion Host, SG vs NACL, VPC Peering, CLI & Terraform, Multi-AZ VPC Mini Project (ALB + ASG) | Completed |
 
 ---
@@ -27,6 +28,18 @@ The [`AWS-IAM`](./AWS-IAM/README.md) module covers a comprehensive hands-on impl
 - **Evidence-Based Verification**: Includes all 12 console screenshots verifying permission enforcement and error diagnostics.
 
 For the full breakdown and policy documents, explore the [AWS-IAM Module](./AWS-IAM/README.md).
+
+---
+
+## Featured Module: Amazon EC2 & Cloud Fundamentals
+
+The [`EC2`](./EC2/README.md) module covers foundational AWS cloud concepts and your first hands-on compute deployment:
+
+- **Cloud & Billing Fundamentals ([`EC2.md`](./EC2/EC2.md))**: On-Premises vs. Cloud comparison, hybrid cloud use cases, AWS Free Tier credit model vs. legacy 12-month tier, Always-Free limits, and billing best practices.
+- **Global Infrastructure & Multi-AZ HA**: Regions vs. Availability Zones and how combining EC2, ALB, Auto Scaling, and RDS Multi-AZ achieves fault tolerance (with Mermaid architecture diagrams).
+- **First EC2 Instance & Linux Basics**: Console launch checklist, key-pair SSH connection (`chmod 400` + `ssh -i`), privilege escalation, essential Linux commands, and Day-1 security/cost best practices.
+
+For the full notes and command reference, explore the [EC2 Module](./EC2/README.md).
 
 ---
 
@@ -52,6 +65,9 @@ AWS_cloud_resources_My-Cloud-Lab/
 │   ├── IAM_Lab_Documentation.md
 │   ├── policies/
 │   └── screenshots/
+├── EC2/
+│   ├── README.md
+│   └── EC2.md
 └── VPC/
     ├── README.md
     ├── VPC.md
