@@ -15,6 +15,7 @@ This repository serves as a centralized portfolio of hands-on cloud engineering 
 | [**`AWS-IAM/`**](./AWS-IAM/README.md) | **Identity & Access Management (IAM)** | IAM Users, User Groups (RBAC), AWS Managed Policies, Customer Managed Policies, Resource-Level ARNs, Least Privilege, Authorization Troubleshooting | Completed |
 | [**`EC2/`**](./EC2/README.md) | **Amazon EC2 & Cloud Fundamentals** | On-Premises vs Cloud, AWS Free Tier, Regions vs Availability Zones, Multi-AZ High Availability, Launching EC2, SSH Access, Essential Linux Commands | Completed |
 | [**`EBS/`**](./EBS/README.md) | **Amazon EBS (Elastic Block Store)** | `lsblk`, `df -Th`, `hostnamectl`, EBS Volume Types, Create/Attach/Format/Mount, Snapshots, Volume Cloning, Cross-Region DR Copy, Cleanup | Completed |
+| [**`EFS/`**](./EFS/README.md) | **Amazon EFS (Elastic File System)** | NFS (`TCP 2049`), Shared Multi-AZ File Storage, `amazon-efs-utils` + TLS Mount, EFS vs EBS, Lifecycle Policies, Mount Targets, SG Rules | Completed |
 | [**`VPC/`**](./VPC/README.md) | **Virtual Private Cloud (VPC) & VPC Peering** | CIDR & Reserved IPs, Public vs Private Subnets, Route Tables, IGW, NAT Gateway, Bastion Host, SG vs NACL, VPC Peering, CLI & Terraform, Multi-AZ VPC Mini Project (ALB + ASG) | Completed |
 
 ---
@@ -56,6 +57,18 @@ For the full notes and command reference, explore the [EBS Module](./EBS/README.
 
 ---
 
+## Featured Module: Amazon EFS (Elastic File System)
+
+The [`EFS`](./EFS/README.md) module covers fully managed, shared, Multi-AZ file storage for Amazon EC2 and container workloads:
+
+- **NFS & EFS Fundamentals ([`EFS.md`](./EFS/EFS.md))**: How NFS (`TCP 2049`) powers EFS, auto-scaling shared file access, performance modes (General Purpose vs. Max I/O), and a clear **EFS vs. EBS** decision guide.
+- **Mounting & Security**: Creating a file system, mounting securely with `amazon-efs-utils` and TLS (`-o tls`), fallback NFSv4 mounting, and Security Group rules scoped to EC2 instances.
+- **Lifecycle Tiers & Multi-AZ Architecture**: Automatic tiering across **Standard / IA / Archive** and deploying one **Mount Target per AZ** for high availability (with Mermaid diagrams).
+
+For the full notes and command reference, explore the [EFS Module](./EFS/README.md).
+
+---
+
 ## Featured Module: Amazon VPC, VPC Peering & Multi-AZ Mini Project
 
 The [`VPC`](./VPC/README.md) module covers AWS cloud networking from fundamentals to a highly available, production-style deployment:
@@ -84,6 +97,9 @@ AWS_cloud_resources_My-Cloud-Lab/
 ├── EBS/
 │   ├── README.md
 │   └── EBS.md
+├── EFS/
+│   ├── README.md
+│   └── EFS.md
 └── VPC/
     ├── README.md
     ├── VPC.md
