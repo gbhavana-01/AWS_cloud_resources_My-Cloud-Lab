@@ -14,6 +14,7 @@ This repository serves as a centralized portfolio of hands-on cloud engineering 
 | :--- | :--- | :--- | :--- |
 | [**`AWS-IAM/`**](./AWS-IAM/README.md) | **Identity & Access Management (IAM)** | IAM Users, User Groups (RBAC), AWS Managed Policies, Customer Managed Policies, Resource-Level ARNs, Least Privilege, Authorization Troubleshooting | Completed |
 | [**`EC2/`**](./EC2/README.md) | **Amazon EC2 & Cloud Fundamentals** | On-Premises vs Cloud, AWS Free Tier, Regions vs Availability Zones, Multi-AZ High Availability, Launching EC2, SSH Access, Essential Linux Commands | Completed |
+| [**`EBS/`**](./EBS/README.md) | **Amazon EBS (Elastic Block Store)** | `lsblk`, `df -Th`, `hostnamectl`, EBS Volume Types, Create/Attach/Format/Mount, Snapshots, Volume Cloning, Cross-Region DR Copy, Cleanup | Completed |
 | [**`VPC/`**](./VPC/README.md) | **Virtual Private Cloud (VPC) & VPC Peering** | CIDR & Reserved IPs, Public vs Private Subnets, Route Tables, IGW, NAT Gateway, Bastion Host, SG vs NACL, VPC Peering, CLI & Terraform, Multi-AZ VPC Mini Project (ALB + ASG) | Completed |
 
 ---
@@ -43,6 +44,18 @@ For the full notes and command reference, explore the [EC2 Module](./EC2/README.
 
 ---
 
+## Featured Module: Amazon EBS (Elastic Block Store)
+
+The [`EBS`](./EBS/README.md) module covers persistent block storage and backup workflows for Amazon EC2:
+
+- **EBS Fundamentals & Volume Types ([`EBS.md`](./EBS/EBS.md))**: Disk inspection (`lsblk`, `df -Th`, `hostnamectl`), persistence vs. local storage, durability, encryption, resizing, and volume types (`gp3`/`gp2`, `io1`/`io2`, `st1`, `sc1`).
+- **Volume Provisioning & Mounting**: Creating and attaching volumes via the AWS Console, identifying NVMe/Xen device names, formatting with `mkfs.ext4`, and mounting to directories.
+- **Snapshots & Cross-Region DR**: Cloning volumes onto another EC2 instance via snapshots without reformatting, copying snapshots across AWS Regions for disaster recovery, and cleaning up unused resources.
+
+For the full notes and command reference, explore the [EBS Module](./EBS/README.md).
+
+---
+
 ## Featured Module: Amazon VPC, VPC Peering & Multi-AZ Mini Project
 
 The [`VPC`](./VPC/README.md) module covers AWS cloud networking from fundamentals to a highly available, production-style deployment:
@@ -68,6 +81,9 @@ AWS_cloud_resources_My-Cloud-Lab/
 ├── EC2/
 │   ├── README.md
 │   └── EC2.md
+├── EBS/
+│   ├── README.md
+│   └── EBS.md
 └── VPC/
     ├── README.md
     ├── VPC.md
