@@ -12,7 +12,7 @@ Concise reference guide and command cheat sheet for the **AWS Command Line Inter
 
 | File | Topics Covered |
 | :--- | :--- |
-| [**`AWS-CLI.md`**](./AWS-CLI.md) | Why CLI over Console, configuration & credential hygiene, command syntax, practical S3/EC2/SG/IAM/CloudWatch/ASG commands, CI/CD automation use cases, and quick recap |
+| [**`AWS-CLI.md`**](./AWS-CLI.md) | Why CLI over Console, configuration & credential hygiene, command syntax, practical S3/EC2/SG/IAM/CloudWatch/ASG commands, CI/CD automation use cases, and quick recap. |
 
 ---
 
